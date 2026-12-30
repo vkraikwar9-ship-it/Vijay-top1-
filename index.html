@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vijay Top 1 — App Hub</title>
+  <meta name="description" content="Discover clean, fast apps on Vijay Top 1 App Hub. Scan APK/ZIP file sizes and download verified builds." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Welcome Splash Screen -->
+  <div id="welcome-screen" role="dialog" aria-label="Welcome to Vijay Top 1">
+    <div class="splash-ring">
+      <div class="splash-logo">V1</div>
+    </div>
+    <div class="splash-title">Vijay Top 1</div>
+    <div class="splash-sub">Loading your clean, fast App Hub...</div>
+    <div class="splash-bar" aria-hidden="true">
+      <div class="splash-progress"></div>
+    </div>
+    <button id="skip-splash" class="skip-btn" type="button">Skip Intro</button>
+  </div>
+
+  <div class="container">
+    <!-- Sticky Header -->
+    <header>
+      <a class="brand" href="#top" aria-label="Vijay Top 1 Home">
+        <div class="v1-badge">V1</div>
+        <div class="brand-text">
+          <h1>Vijay Top 1</h1>
+          <span>Official App Hub</span>
+        </div>
+      </a>
+
+      <div class="search-wrap">
+        <span class="search-icon" aria-hidden="true">&#128269;</span>
+        <input
+          id="search-input"
+          type="search"
+          placeholder="Search apps on Vijay Top 1..."
+          aria-label="Search apps"
+          autocomplete="off"
+        />
+      </div>
+    </header>
+
+    <!-- Hero & File-Size Scanner -->
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="pill">Verified &bull; Fast &bull; Clean</div>
+          <h2>Discover Clean, Fast Apps on <span>Vijay Top 1</span></h2>
+          <p>
+            Browse curated tools, media players, productivity utilities, and security apps.
+            Check APK or ZIP package sizes locally before downloading.
+          </p>
+          <div class="stats-row">
+            <div class="stat-box">
+              <span class="stat-label">Total Views</span>
+              <strong id="total-views">1,248</strong>
+            </div>
+            <div class="stat-box">
+              <span class="stat-label">Total Downloads</span>
+              <strong id="total-downloads">892</strong>
+            </div>
+            <div class="stat-box">
+              <span class="stat-label">Catalog Apps</span>
+              <strong id="total-apps">0</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="scanner-card">
+          <h3>File-Size Scanner</h3>
+          <p class="scanner-desc">Drag &amp; drop or choose an APK/ZIP file to inspect its size locally.</p>
+          <label id="drop-zone" class="drop-zone" for="file-input">
+            <input id="file-input" type="file" accept=".apk,.zip,.xapk,.aab,application/octet-stream" hidden />
+            <span class="drop-icon">&#128230;</span>
+            <strong>Choose App File</strong>
+            <span>or drag &amp; drop here</span>
+          </label>
+          <div id="scan-result" class="scan-result hidden" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- Category Filters -->
+      <section class="controls">
+        <div id="category-tabs" class="category-tabs" role="tablist" aria-label="App categories">
+          <button class="tab active" data-category="All" role="tab" aria-selected="true">All</button>
+          <button class="tab" data-category="Tools" role="tab" aria-selected="false">Tools</button>
+          <button class="tab" data-category="Media" role="tab" aria-selected="false">Media</button>
+          <button class="tab" data-category="Productivity" role="tab" aria-selected="false">Productivity</button>
+          <button class="tab" data-category="Security" role="tab" aria-selected="false">Security</button>
+          <button class="tab" data-category="Uploaded" role="tab" aria-selected="false">Uploaded</button>
+        </div>
+      </section>
+
+      <!-- Apps Grid -->
+      <section aria-label="App catalog">
+        <div id="apps-grid" class="apps-grid"></div>
+        <div id="empty-state" class="empty-state hidden">
+          No apps match your search or selected category.
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; <span id="year">2026</span> Vijay Top 1 App Hub. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <!-- Set Download URL Modal -->
+  <div id="url-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <h3 id="modal-title">Set Download URL</h3>
+      <p id="modal-app-name" class="modal-sub"></p>
+      <input id="modal-url-input" type="url" placeholder="https://example.com/app.apk" />
+      <div class="modal-actions">
+        <button id="modal-cancel" class="btn btn-secondary" type="button">Cancel</button>
+        <button id="modal-save" class="btn btn-primary" type="button">Save URL</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

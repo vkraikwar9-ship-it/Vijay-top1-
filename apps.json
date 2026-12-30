@@ -1,0 +1,76 @@
+{
+  "hubName": "Vijay Top 1",
+  "updatedAt": "2026-12-30",
+  "stats": {
+    "baseViews": 1248,
+    "baseDownloads": 892
+  },
+  "apps": [
+    {
+      "id": "vijay-top-1-core",
+      "name": "Vijay Top 1",
+      "version": "v3.0.0",
+      "category": "Tools",
+      "size": "32 MB",
+      "rating": 4.5,
+      "icon": "V1",
+      "description": "Core Vijay Top 1 hub utility with fast launcher and package inspector.",
+      "downloadUrl": ""
+    },
+    {
+      "id": "app-premium-suite",
+      "name": "App Premium",
+      "version": "v2.3.0",
+      "category": "Productivity",
+      "size": "47 MB",
+      "rating": 4.5,
+      "icon": "AP",
+      "description": "All-in-one productivity companion for clean workflows and quick shortcuts.",
+      "downloadUrl": ""
+    },
+    {
+      "id": "android-turbo-tools",
+      "name": "Android Tools",
+      "version": "v5.3.0",
+      "category": "Tools",
+      "size": "28 MB",
+      "rating": 4.5,
+      "icon": "AT",
+      "description": "Lightweight system diagnostics, cache cleaner, and device info helper.",
+      "downloadUrl": ""
+    },
+    {
+      "id": "media-vault-hd",
+      "name": "Media Vault HD",
+      "version": "v1.4.2",
+      "category": "Media",
+      "size": "39 MB",
+      "rating": 4.6,
+      "icon": "MV",
+      "description": "Fast offline media viewer with dark mode and folder organization.",
+      "downloadUrl": ""
+    },
+    {
+      "id": "shield-guard-pro",
+      "name": "Shield Guard",
+      "version": "v2.0.9",
+      "category": "Security",
+      "size": "24 MB",
+      "rating": 4.5,
+      "icon": "SG",
+      "description": "App permission checker and lightweight privacy scanner for Android.",
+      "downloadUrl": ""
+    },
+    {
+      "id": "git-flow-mobile",
+      "name": "GitFlow Mobile",
+      "version": "v1.2.3",
+      "category": "Productivity",
+      "size": "43 MB",
+      "rating": 4.5,
+      "icon": "GF",
+      "description": "Browse repositories, release notes, and APK build artifacts on the go.",
+      "downloadUrl": ""
+    }
+  ]
+}
